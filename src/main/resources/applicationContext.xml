@@ -12,6 +12,8 @@
     <bean id="student" class="service.Student"> <!--id here says what should be the refernece for the bean-->
         <property name="address" ref="address"/>
         <!--here => ref="address" → pass another bean (object)-->
+
+        <!-- <constructor-arg ref="address"/>-->
     </bean>
 
     <bean class="main.main"/>
